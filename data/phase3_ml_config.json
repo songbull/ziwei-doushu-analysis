@@ -1,0 +1,202 @@
+{
+  "probability_predictor": {
+    "career_success": {
+      "mean": 0.72,
+      "display_name": "事业成功",
+      "support_topics": ["事业", "命格", "运势"],
+      "focus_stars": ["紫微", "天府", "太阳", "武曲", "天相", "七杀"],
+      "risk_stars": ["化忌", "地劫", "地空", "擎羊", "陀罗"],
+      "age_window": [28, 55]
+    },
+    "marriage_harmony": {
+      "mean": 0.66,
+      "display_name": "婚姻和谐",
+      "support_topics": ["婚姻", "人际", "命格"],
+      "focus_stars": ["天同", "太阴", "天喜", "红鸾", "天相"],
+      "risk_stars": ["化忌", "咸池", "蜚廉", "擎羊", "陀罗"],
+      "age_window": [24, 50]
+    },
+    "wealth_potential": {
+      "mean": 0.64,
+      "display_name": "财富潜力",
+      "support_topics": ["财运", "事业", "运势"],
+      "focus_stars": ["武曲", "天府", "禄存", "化禄", "贪狼"],
+      "risk_stars": ["化忌", "地劫", "地空", "大耗", "火星"],
+      "age_window": [30, 60]
+    },
+    "health_stability": {
+      "mean": 0.7,
+      "display_name": "健康稳定",
+      "support_topics": ["健康", "运势", "命格"],
+      "focus_stars": ["天梁", "天同", "太阴", "天府"],
+      "risk_stars": ["化忌", "火星", "铃星", "白虎", "病符"],
+      "age_window": [20, 65]
+    }
+  },
+  "pattern_recognizer": {
+    "data_path": "data/phase3_pattern_rules.json",
+    "weights": {
+      "certainty_coverage": 0.55,
+      "certainty_pattern_signals": 0.25,
+      "certainty_matched_star_count": 0.2,
+      "structural_bonus_step": 0.02,
+      "structural_bonus_cap": 0.15
+    }
+  },
+  "trend_analyzer": {
+    "display_names": {
+      "career_progression": "事业发展",
+      "wealth_accumulation": "财富积累",
+      "relationship_stability": "感情稳定",
+      "health_trend": "健康趋势"
+    },
+    "data_path": "data/phase3_trend_samples.json"
+  },
+  "personalization_engine": {
+    "high_confidence_threshold": 0.62,
+    "topic_rules": [
+      {
+        "topic_keywords": ["事业"],
+        "statement_keywords": [],
+        "recommendation": "建议把职业目标拆成阶段里程碑，优先放大已验证有效的优势方向"
+      },
+      {
+        "topic_keywords": ["财运"],
+        "statement_keywords": ["财"],
+        "recommendation": "建议以稳健现金流为核心，再考虑高波动机会，避免情绪化决策"
+      },
+      {
+        "topic_keywords": ["婚姻", "人际"],
+        "statement_keywords": [],
+        "recommendation": "建议把沟通频率和边界感一起经营，重要关系尽量减少情绪化对抗"
+      },
+      {
+        "topic_keywords": ["健康"],
+        "statement_keywords": [],
+        "recommendation": "建议把作息、运动和体检排进固定节奏，用稳定习惯替代临时补救"
+      },
+      {
+        "topic_keywords": ["命格"],
+        "statement_keywords": [],
+        "recommendation": "建议围绕长期优势做复利布局，减少频繁换方向带来的消耗"
+      },
+      {
+        "topic_keywords": ["运势"],
+        "statement_keywords": [],
+        "recommendation": "建议把关键决策拆分推进，顺势阶段加速，波动阶段保留缓冲"
+      }
+    ],
+    "default_recommendations": [
+      "建议定期回顾命盘分析与现实反馈，把判断结果沉淀成自己的决策经验",
+      "建议把高置信结论优先用于长期规划，把低置信结论留作观察项",
+      "建议结合实际生活持续验证分析结果，避免把单次判断当成绝对结论"
+    ]
+  },
+  "analysis_pipeline": {
+    "prediction_topics": [
+      "career_success",
+      "marriage_harmony",
+      "wealth_potential",
+      "health_stability"
+    ],
+    "trend_topics": [
+      "career_progression",
+      "wealth_accumulation",
+      "relationship_stability",
+      "health_trend"
+    ],
+    "confidence_adjustment": {
+      "base_ml_weight": 0.25,
+      "evidence_weight_step": 0.01,
+      "max_ml_weight": 0.4
+    }
+  },
+  "visualization": {
+    "theme": {
+      "colors": {
+        "primary": "#4A90E2",
+        "success": "#7ED321",
+        "warning": "#F5A623",
+        "danger": "#D0021B",
+        "neutral": "#9B9B9B"
+      },
+      "trend_palette": ["#4A90E2", "#7ED321", "#F5A623", "#D0021B"],
+      "confidence_labels": {
+        "VERY_HIGH": "极高",
+        "HIGH": "高",
+        "MEDIUM": "中等",
+        "LOW": "低",
+        "VERY_LOW": "极低",
+        "unknown": "未知"
+      }
+    },
+    "ml_predictions_chart": {
+      "title": "机器学习预测结果",
+      "description": "基于机器学习模型的概率预测结果",
+      "dataset_label": "预测概率",
+      "x_axis": "预测领域",
+      "y_axis": "概率值 (0-1)"
+    },
+    "trend_analysis_timeline": {
+      "title": "人生趋势预测",
+      "description": "基于年龄段的历史趋势分析和未来预测",
+      "x_axis": "年龄段",
+      "y_axis": "趋势值 (0-1)",
+      "prediction_horizon": "10年"
+    },
+    "confidence_comparison": {
+      "title": "置信度对比分析",
+      "description": "Phase 2与Phase 3置信度的对比，展示机器学习调整效果",
+      "phase2_label": "Phase 2 置信度",
+      "phase3_label": "Phase 3 调整后置信度",
+      "comparison_type": "before_after"
+    },
+    "personalization_panel": {
+      "title": "个性化推荐",
+      "description": "基于您的命盘特征和当前分析结果的个性化建议",
+      "generated_for": "individual_user",
+      "priority_cycle": ["high", "medium", "low"],
+      "default_category": "自我提升",
+      "category_rules": [
+        {
+          "name": "事业发展",
+          "keywords": ["事业", "职业", "工作"]
+        },
+        {
+          "name": "财富管理",
+          "keywords": ["财", "钱", "投资"]
+        },
+        {
+          "name": "感情生活",
+          "keywords": ["婚", "感情", "关系"]
+        },
+        {
+          "name": "健康养生",
+          "keywords": ["健康", "身体", "养生"]
+        }
+      ]
+    },
+    "summary_dashboard": {
+      "title": "Phase 3 分析总览",
+      "description": "Phase 3深度分析的完整统计概览",
+      "phase": "phase3",
+      "features_enabled": [
+        "ml_prediction",
+        "trend_analysis",
+        "personalization",
+        "confidence_adjustment"
+      ]
+    },
+    "mermaid": {
+      "flowchart_data_label": "命盘数据",
+      "flowchart_feature_label": "特征提取",
+      "flowchart_prediction_label": "机器学习预测",
+      "flowchart_summary_label": "预测结果汇总",
+      "confidence_prefix": "置信度",
+      "trend_current_label": "当前状态",
+      "trend_future_label": "未来趋势",
+      "trend_seed_label": "趋势起点",
+      "trend_summary_label": "预测方向"
+    }
+  }
+}

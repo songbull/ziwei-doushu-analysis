@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "source": "phase3-default-trend-samples",
+    "version": "1.0",
+    "description": "Phase 3 趋势分析默认样本数据，用于演示与可视化回归。"
+  },
+  "historical_data": {
+    "career_progression": [0.3, 0.4, 0.5, 0.6, 0.7, 0.75, 0.8],
+    "wealth_accumulation": [0.2, 0.3, 0.4, 0.45, 0.5, 0.55, 0.6],
+    "relationship_stability": [0.6, 0.65, 0.7, 0.75, 0.8, 0.82, 0.85],
+    "health_trend": [0.8, 0.78, 0.75, 0.77, 0.8, 0.82, 0.85]
+  }
+}

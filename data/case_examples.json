@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "description": "紫微斗数实战命例库",
+    "source": "紫微斗数精成",
+    "version": "1.0"
+  },
+  "case_examples": [
+    {
+      "id": 1,
+      "name": "蒋介石",
+      "birth_year": 1887,
+      "birth_month": 10,
+      "birth_day": 31,
+      "birth_time": "午",
+      "gender": "男",
+      "description": "民国时期重要政治人物",
+      "key_features": [
+        "紫微天府在命宫",
+        "三方四正吉星众多",
+        "具有领导才能"
+      ],
+      "life_summary": "从军校学生成为民国领袖，经历多次政治军事斗争",
+      "reference": "紫微斗数精成第十一章"
+    },
+    {
+      "id": 2,
+      "name": "毛泽东",
+      "birth_year": 1893,
+      "birth_month": 12,
+      "birth_day": 26,
+      "birth_time": "辰",
+      "gender": "男",
+      "description": "中华人民共和国开国领袖",
+      "key_features": [
+        "太阳在命宫",
+        "具有强烈的开创精神",
+        "三方会照吉星众多"
+      ],
+      "life_summary": "从农民家庭出身，领导中国革命取得胜利",
+      "reference": "紫微斗数精成第十一章"
+    },
+    {
+      "id": 3,
+      "name": "普通男命案例",
+      "birth_year": 1985,
+      "birth_month": 8,
+      "birth_day": 12,
+      "birth_time": "戌",
+      "gender": "男",
+      "description": "1985年乙丑年男命",
+      "key_features": [
+        "天同在命宫",
+        "温和善良，人缘好",
+        "适合服务业"
+      ],
+      "life_summary": "性格温和，适合稳定工作，中年后运势渐佳",
+      "reference": "紫微斗数精成第六章"
+    },
+    {
+      "id": 4,
+      "name": "普通女命案例",
+      "birth_year": 1990,
+      "birth_month": 5,
+      "birth_day": 15,
+      "birth_time": "酉",
+      "gender": "女",
+      "description": "1990年庚午年女命",
+      "key_features": [
+        "太阴在命宫",
+        "温柔贤淑",
+        "善理财"
+      ],
+      "life_summary": "性格温柔，适合文职工作，婚姻较美满",
+      "reference": "紫微斗数精成第七章"
+    },
+    {
+      "id": 5,
+      "name": "富贵格局案例",
+      "birth_year": 1978,
+      "birth_month": 3,
+      "birth_day": 8,
+      "birth_time": "寅",
+      "gender": "男",
+      "description": "三奇佳会格命例",
+      "key_features": [
+        "命财官迁三方会齐化禄化权化科",
+        "大富大贵之象",
+        "适合从政或大企业管理"
+      ],
+      "life_summary": "早年辛苦，中年后事业腾飞，有较高社会地位",
+      "reference": "紫微斗数精成第六章第四节"
+    },
+    {
+      "id": 6,
+      "name": "破军坐命案例",
+      "birth_year": 1982,
+      "birth_month": 11,
+      "birth_day": 20,
+      "birth_time": "子",
+      "gender": "男",
+      "description": "破军坐命，开创变动之命",
+      "key_features": [
+        "破军在命宫",
+        "开创精神强",
+        "变动大，先破后成"
+      ],
+      "life_summary": "早年奔波，多次转业，中年后事业稳定",
+      "reference": "紫微斗数精成第八章第十四节"
+    },
+    {
+      "id": 7,
+      "name": "机月同梁格案例",
+      "birth_year": 1975,
+      "birth_month": 9,
+      "birth_day": 3,
+      "birth_time": "卯",
+      "gender": "男",
+      "description": "机月同梁格，适合公务机关",
+      "key_features": [
+        "天机太阴天同天梁会齐",
+        "技术管理型",
+        "适合公务员或大企业"
+      ],
+      "life_summary": "在政府机关工作，逐步晋升，生活稳定",
+      "reference": "紫微斗数精成第六章第四节"
+    },
+    {
+      "id": 8,
+      "name": "桃花格局案例",
+      "birth_year": 1988,
+      "birth_month": 4,
+      "birth_day": 18,
+      "birth_time": "亥",
+      "gender": "女",
+      "description": "桃花星众多，感情丰富",
+      "key_features": [
+        "贪狼在命宫",
+        "红鸾天喜会照",
+        "感情生活丰富"
+      ],
+      "life_summary": "异性缘佳，感情生活多姿多彩，婚姻需慎重选择",
+      "reference": "紫微斗数精成第六章第九节"
+    }
+  ]
+}

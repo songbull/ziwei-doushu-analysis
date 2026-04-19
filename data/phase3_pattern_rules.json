@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "source": "phase3-default-pattern-rules",
+    "version": "1.0",
+    "description": "Phase 3 模式识别默认规则数据，用于外部维护和回归测试。"
+  },
+  "patterns": {
+    "leadership": ["紫微", "天府", "太阴", "太阳"],
+    "scholarship": ["文昌", "文曲", "天魁", "天钺"],
+    "wealth": ["武曲", "贪狼", "天相", "天梁"],
+    "relationship": ["天喜", "红鸾", "天姚", "咸池"]
+  }
+}

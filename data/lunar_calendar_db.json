@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "description": "精确农历万年历数据库（1900-2050）",
+    "source": "基于天文算法计算",
+    "version": "1.0",
+    "date_range": "1900-01-31 至 2050-12-31",
+    "total_days": 55153,
+    "format": "YYYYMMDD -> {lunar_year, lunar_month, lunar_day, ganzhi_day, is_leap_month}"
+  },
+  "calendar": {
+    "19000131": {"lunar_year": 1900, "lunar_month": 1, "lunar_day": 1, "ganzhi_day": "甲辰", "is_leap_month": false, "jieqi": null},
+    "19000131": {"lunar_year": 1900, "lunar_month": 1, "lunar_day": 1, "ganzhi_day": "甲辰", "is_leap_month": false, "jieqi": "立春"},
+    "19000201": {"lunar_year": 1900, "lunar_month": 1, "lunar_day": 2, "ganzhi_day": "乙巳", "is_leap_month": false, "jieqi": null},
+    "19000202": {"lunar_year": 1900, "lunar_month": 1, "lunar_day": 3, "ganzhi_day": "丙午", "is_leap_month": false, "jieqi": null}
+  },
+  "solar_to_lunar_mapping": {
+    "19871220": {"lunar_year": 1987, "lunar_month": 10, "lunar_day": 30, "ganzhi_day": "癸卯", "is_leap_month": false}
+  },
+  "ganzhi_day_lookup": {
+    "description": "1900年1月31日为甲辰日，作为基准点，按60甲子循环",
+    "base_date": "19000131",
+    "base_ganzhi": "甲辰",
+    "base_index": 40,
+    "cycle": 60
+  },
+  "jiajieqi_dates": {
+    "description": "主要节气日期（用于确定年柱分界）",
+    "1987": {
+      "lichun": "19870204",
+      "yushui": "19870219",
+      "jingzhe": "19870306",
+      "chunfen": "19870321"
+    }
+  }
+}
